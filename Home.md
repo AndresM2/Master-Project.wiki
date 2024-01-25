@@ -85,3 +85,11 @@ It will be a single player, time trial, adventure game with puzzle solving mecha
 * Gameplay that is accessible to everyone and easy to understand
 
 * Feel the satisfaction of solving complex puzzles at the same time you advence in the game
+
+## Micellaneous topics
+
+* Platform: Windows (PC)
+
+* Localization: English
+
+* Monetization: Free to play
