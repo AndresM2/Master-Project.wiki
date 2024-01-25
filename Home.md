@@ -30,6 +30,10 @@ This game has a first person camera in order to make a more inmersive experience
 
 Easy puzzle like sudoku, crosswords, etc, so you can resolve them in time
 
+![sudoku](https://github.com/AndresM2/Master-Project/blob/main/References/sudoku.png)
+
+![crossword](https://github.com/AndresM2/Master-Project/blob/main/References/crossword.jpg)
+
 * Game Flow
 
 You have to unlock the door by solving three puzzles, to do so you have to explore the house and find them, it doesn't matter in which order you resolve them. You will have a time trial and if you dont solve them in time then you die.
