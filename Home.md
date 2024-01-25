@@ -22,6 +22,10 @@ In short terms your goal is to solve all the puzzles in the house, and in long t
 
 This game has a first person camera in order to make a more inmersive experience. The base references are the camera from "Amnesia" and "Visage".
 
+![amnesia](https://github.com/AndresM2/Master-Project/blob/main/References/amnesia.jpg)
+
+![visage]()
+
 * Puzzle Solving
 
 Easy puzzle like sudoku, crosswords, etc, so you can resolve them in time
