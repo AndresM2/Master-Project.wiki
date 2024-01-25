@@ -20,7 +20,7 @@ In short terms your goal is to solve all the puzzles in the house, and in long t
 
 * First Person Camera
 
-This game has a first person camera in order to make a more inmersive experience. The base references are the camera from amnesia and visage.
+This game has a first person camera in order to make a more inmersive experience. The base references are the camera from "Amnesia" and "Visage".
 
 * Puzzle Solving
 
