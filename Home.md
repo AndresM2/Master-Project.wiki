@@ -80,6 +80,10 @@ Its complicated to be a new product and compete in the market with the already e
 
 The market for puzzle games has been increasing exponentially over the years, in 2023 the genre managed to earn an estimated 15.17 Billion dollars according to a market study, the most recent being in October last year. In terms of downloads the growth has not been as dramatic as in revenue but it has also been observed that players are increasingly interested in games of this type, being so in the year 2023 there were about 14.48 billion downloads, it is estimated that this number will increase in 2024 to about 16.25 billion if it continues in this line. That's why I'm betting on a project of this type, as it seems that the genre has a favourable future with which it can attract many new players.
 
+![puzzlerevenue](https://github.com/AndresM2/Master-Project/blob/main/References/puzzlerevenue.png)
+
+Revenue of the puzzle game with an estimation for the next years
+
 ## Target audience
 
  The perfect target for this game will be people between the age of 18 and 34 years old that play games on a frequent basis, both male and female and like to play a small period of time but also frequently return to play and loves the replayability nature of the games and their preferred platform to play them is the PC.
