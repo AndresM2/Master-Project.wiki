@@ -82,7 +82,11 @@ The market for puzzle games has been increasing exponentially over the years, in
 
 ![puzzlerevenue](https://github.com/AndresM2/Master-Project/blob/main/References/puzzlerevenue.png)
 
-Revenue of the puzzle game with an estimation for the next years
+Revenue of the puzzle game genre with an estimation for the next years (in dollars)
+
+![puzzlestats](https://github.com/AndresM2/Master-Project/blob/main/References/puzzlestats.png)
+
+Downloads of the puzzle game genre with an estimation for the next years
 
 ## Target audience
 
