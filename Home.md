@@ -84,7 +84,7 @@ For the SFX we can organise them in two types, diegetic and non-diegetic, for th
 
 ## Technical description 
 
-The game will be only shipped to computer and you can control it with the keyboard and mouse, i don't plan to ship it to console or mobile, it will be developed all in C++ using OpenGL and assimp. For management of the project and organization will be used github.
+The game will be only shipped to computer and you can control it with the keyboard and mouse, i don't plan to ship it to console or mobile, it will be developed all in C++ using OpenGL and assimp. For management of the project and organization will be used github (this repository).
 
 ## Market opportunities
 
