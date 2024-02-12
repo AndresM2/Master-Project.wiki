@@ -50,6 +50,8 @@ The player will have a time limit that will determine whether if you complete th
 
 You have to unlock the door by solving three puzzles, to do so you have to explore the house and find them, it doesn't matter in which order you resolve them. You will have a time trial and if you dont solve them in time then you die.
 
+![Flowmaster.drawio](https://github.com/AndresM2/Master-Project/blob/main/References/Flowmaster.drawio.png)
+
 * **Progression and challenge**
 
 Because of the short duration of the game the player will no notice any improvement or evolution during his time playing.
